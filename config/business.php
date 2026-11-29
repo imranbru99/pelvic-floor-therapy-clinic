@@ -2,9 +2,9 @@
 
 return [
 
-    'brand_name' => env('BUSINESS_BRAND_NAME', env('APP_NAME', 'Slatepeak Asbestos')),
+    'brand_name' => env('BUSINESS_BRAND_NAME', env('APP_NAME', 'CoreHarbor Pelvic Floor Therapy')),
 
-    'industry' => env('BUSINESS_INDUSTRY', 'asbestos_testing'),
+    'industry' => env('BUSINESS_INDUSTRY', 'pelvic_floor_therapy_clinic'),
 
     'job_label' => env('BUSINESS_JOB_LABEL', 'Job'),
 

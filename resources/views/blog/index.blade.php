@@ -1,13 +1,13 @@
 @extends('layouts.app')
 
-@section('title', 'Asbestos Lab Blog')
-@section('meta_description', 'Practical notes on asbestos surveys, air clearance, and PLM/TEM analysis from Slatepeak Asbestos Lab in Denver.')
+@section('title', 'CoreHarbor Journal')
+@section('meta_description', 'Practical notes on pelvic floor rehabilitation, postpartum recovery, bladder and bowel coaching, pelvic pain support, and core return-to-function care from CoreHarbor Pelvic Floor Therapy in Nashville.')
 
 @section('content')
 <section class="section">
     <div class="wrap">
-        <h2>From the lab bench</h2>
-        <p class="lede">Practical notes on surveys, clearance monitoring, lab methods, and Front Range project tips.</p>
+        <h2>From the care team</h2>
+        <p class="lede">Practical notes on pelvic floor rehabilitation, postpartum recovery, bladder and bowel coaching, pelvic pain support, and core return-to-function care, scheduling, and patient support from CoreHarbor.</p>
         <div class="grid-3">
             @forelse($posts as $post)
                 <a class="panel" href="{{ route('blog.show', $post->slug) }}">

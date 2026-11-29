@@ -32,7 +32,7 @@ class AiStudio extends Page implements HasForms
     {
         $this->form->fill([
             'type' => 'blog',
-            'prompt' => 'When a Denver remodel needs an asbestos survey before demo day',
+            'prompt' => 'How should CoreHarbor explain pelvic floor rehabilitation, postpartum recovery, bladder and bowel coaching, pelvic pain support, and core return-to-function care for a first-time patient?',
         ]);
     }
 
